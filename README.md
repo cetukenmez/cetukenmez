@@ -72,4 +72,13 @@
       <a href="https://cordeliasoftware.net/butceplanla?mgz=android&amp;s=gh"><img src="assets/google-play-badge.png" alt="Get it on Google Play" height="40"></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="104"><img src="assets/kliffo.png" width="80" alt="Kliffo"></td>
+    <td>
+      <b>Kliffo</b> <sub>· TV Show &amp; Movie Tracker · coming soon / yakında</sub><br>
+      Never forget where you left off: mark the episodes you watch, see where you left off and get notified when new episodes and seasons arrive.<br>
+      <i>Nerede kaldığını asla unutma: izlediğin bölümleri işaretle, nerede kaldığını gör, yeni bölüm ve sezon çıkınca bildirim al.</i><br>
+      <sub>.NET MAUI · ASP.NET Core · MariaDB · TMDB API · Firebase</sub>
+    </td>
+  </tr>
 </table>
