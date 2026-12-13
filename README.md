@@ -75,10 +75,11 @@
   <tr>
     <td align="center" width="104"><img src="assets/kliffo.png" width="80" alt="Kliffo"></td>
     <td>
-      <b>Kliffo</b> <sub>· TV Show &amp; Movie Tracker · iOS coming soon / iOS yakında</sub><br>
+      <b>Kliffo</b> <sub>· TV Show &amp; Movie Tracker</sub><br>
       Never forget where you left off: mark the episodes you watch, see where you left off and get notified when new episodes and seasons arrive.<br>
       <i>Nerede kaldığını asla unutma: izlediğin bölümleri işaretle, nerede kaldığını gör, yeni bölüm ve sezon çıkınca bildirim al.</i><br>
       <sub>.NET MAUI · ASP.NET Core · MariaDB · TMDB API · Firebase</sub><br>
+      <a href="https://cordeliasoftware.net/kliffo?mgz=ios&amp;s=gh"><img src="assets/app-store-badge.svg" alt="Download on the App Store" height="40"></a>
       <a href="https://cordeliasoftware.net/kliffo?mgz=android&amp;s=gh"><img src="assets/google-play-badge.png" alt="Get it on Google Play" height="40"></a>
     </td>
   </tr>
